@@ -7,7 +7,7 @@ class GeminiService {
   static final GeminiService instance = GeminiService._();
 
   // TODO: Add your Gemini API key here
-  static const String _apiKey = 'AIzaSyB9FWlLt1VUr8zCdiX_durQfi9MQeC2KZI';
+  static const String _apiKey = 'Your_API_KEY';
 
   GenerativeModel? _model;
 
